@@ -36,7 +36,7 @@
 /* ---------- hero ---------- */
 .hero { position: relative; height: 100svh; background: var(--preto); }
 .hero__fixo {
-  --fundo: #070707;
+  --fundo: #060a12;
   position: relative; height: 100svh; overflow: hidden;
   background: var(--fundo);
   color: var(--branco);

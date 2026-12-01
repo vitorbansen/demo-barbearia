@@ -4,7 +4,7 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { clamp, faixa, lerp, suave, CELULAR } from './ease.js';
 
-const ESCURO = [7, 7, 7], CLARO = [234, 232, 229];
+const ESCURO = [6, 10, 18], CLARO = [234, 232, 229];
 
 export function heroRolando({ cena, aoClarear }) {
   const secao = document.querySelector('.hero');

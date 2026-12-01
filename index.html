@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>RV Tech · Barbearia</title>
   <meta name="description" content="Degradê, navalha e barba na toalha quente. Escolha o barbeiro, o horário e segure a cadeira em menos de um minuto.">
-  <meta name="theme-color" content="#0a0a0a">
+  <meta name="theme-color" content="#060a12">
   <link rel="icon" href="/marca.svg" type="image/svg+xml">
   <!-- primeira pintura: nunca a página crua. A abertura liga aqui, antes de qualquer arquivo, com o CSS crítico dela
        inline (fundo preto, textura de cabelo, nome escondido até a fonte chegar); a folha do site vem em <link> -->
@@ -20,16 +20,16 @@
     })();
   </script>
   <style>
-    html { background: #070707; color-scheme: dark; }
+    html { background: #060a12; color-scheme: dark; }
     html:not(.assentou) *, html:not(.assentou) *::before, html:not(.assentou) *::after { transition: none !important; }
-    body { margin: 0; background: #070707; }
+    body { margin: 0; background: #060a12; }
     .abertura-on body { overflow: hidden; }
     /* o cardápio sobe por cima do fim do hero só depois que o JS prende o hero (antes, a margem puxaria ele para a 1ª tela) */
     html:not(.js-pronto) .cardapio { margin-top: 0 !important; }
     .abertura-on .nav, .abertura-on [data-ui] { opacity: 0; }
     .abertura-on .hero__p { opacity: 0; }
     .abertura-on .hero__cabelo { opacity: 1; }
-    .hero__cabelo { position: absolute; inset: 0; opacity: 0; background: #070707 center / cover no-repeat; }
+    .hero__cabelo { position: absolute; inset: 0; opacity: 0; background: #060a12 center / cover no-repeat; }
     .abertura-on .hero__cabelo { background-image: url(/img/cabelo.webp); }
   </style>
   <link rel="preload" href="/img/cabelo.webp" as="image" fetchpriority="high">
@@ -166,6 +166,7 @@
     </section>
 
     <!-- #1 POR QUE AGENDAR: a frase no meio; relógio, pomada e borrifador giram em volta e trocam o dado de baixo -->
+    <!-- MANIFESTO DESLIGADO: para voltar, apague esta linha e a linha "FIM DO MANIFESTO" logo abaixo da seção
     <section class="manifesto secao--clara" id="porque" data-cena aria-labelledby="manifesto-titulo">
       <div class="manifesto__fixo">
         <p class="rotulo mono manifesto__rotulo">#1 · Por que agendar aqui</p>
@@ -181,12 +182,13 @@
         </div>
       </div>
     </section>
+    FIM DO MANIFESTO -->
 
     <!-- #2 AS CADEIRAS: quatro espelhos com luminária; o escolhido abre e acende -->
     <section class="espelhos secao secao--escura" id="espelhos" data-cena aria-labelledby="espelhos-titulo">
       <div class="espelhos__fixo">
         <div class="secao__miolo">
-          <p class="rotulo mono">#2 · As cadeiras</p>
+          <p class="rotulo mono">#1 · As cadeiras</p>
           <h2 class="titulo" id="espelhos-titulo" data-titulo><span class="leve">Quatro espelhos.</span> <span class="forte">Escolha o seu.</span></h2>
           <p class="secao__texto">Cada barbeiro tem a própria bancada e a própria agenda. Escolha um espelho para acender a luz dele.</p>
           <div class="espelhos__fila" role="tablist" aria-label="Barbeiros">
@@ -298,7 +300,7 @@
     <!-- #3 O CLUBE: três planos em leque, o do meio escuro; a economia conta quando entra -->
     <section class="clube secao secao--clara" id="clube" aria-labelledby="clube-titulo">
       <div class="secao__miolo">
-        <p class="rotulo mono">#3 · O clube</p>
+        <p class="rotulo mono">#2 · O clube</p>
         <h2 class="titulo" id="clube-titulo" data-titulo><span class="leve">Seu corte,</span> <span class="forte">no calendário.</span></h2>
         <p class="secao__texto">Um degradê segura umas três semanas. Quem é do clube tem cadeira fixa e paga menos do que avulso.</p>
         <div class="clube__leque">
@@ -331,7 +333,7 @@
     <!-- #4 A BANCADA: o que o barbeiro usou, em pedestal sob o foco -->
     <section class="loja secao secao--escura" id="loja" aria-labelledby="loja-titulo">
       <div class="secao__miolo">
-        <p class="rotulo mono">#4 · A bancada</p>
+        <p class="rotulo mono">#3 · A bancada</p>
         <h2 class="titulo" id="loja-titulo" data-titulo><span class="leve">O que seu barbeiro</span> <span class="forte">usou em você.</span></h2>
         <p class="secao__texto">Leve na hora do corte ou receba em casa no dia seguinte.</p>
         <ul class="loja__grade">
@@ -372,7 +374,7 @@
     <section class="avaliacoes secao secao--clara" id="avaliacoes" aria-labelledby="avaliacoes-titulo">
       <div class="secao__miolo avaliacoes__miolo">
         <div class="avaliacoes__nota">
-          <p class="rotulo mono">#5 · Dito na cadeira</p>
+          <p class="rotulo mono">#4 · Dito na cadeira</p>
           <h2 class="sr" id="avaliacoes-titulo">Nota 4,9 no Google</h2>
           <p class="nota-grande" aria-hidden="true"><span class="odometro" data-valor="4">4</span><span class="nota-grande__virgula">,</span><span class="odometro" data-valor="9">9</span></p>
           <p class="mono avaliacoes__fonte"><span aria-hidden="true">★★★★★</span> · 612 avaliações no Google</p>
@@ -391,7 +393,7 @@
     <section class="endereco secao secao--escura" id="endereco" aria-labelledby="endereco-titulo">
       <div class="secao__miolo endereco__miolo">
         <div class="endereco__texto">
-          <p class="rotulo mono">#6 · Onde fica</p>
+          <p class="rotulo mono">#5 · Onde fica</p>
           <h2 class="titulo titulo--duas" id="endereco-titulo" data-titulo><span class="leve">A duas quadras</span> <span class="forte">do metrô.</span></h2>
           <address class="endereco__lugar">Rua das Palmeiras, 240 · Centro<br>Estacionamento conveniado na esquina<br><a href="#endereco" class="endereco__fone">WhatsApp (00) 90000-0142</a></address>
           <dl class="horario mono">
@@ -427,11 +429,11 @@
       <div class="secao__miolo duvidas__miolo">
         <h2 class="titulo duvidas__titulo" id="duvidas-titulo" data-titulo="desfoque"><span class="leve">Antes de</span> <span class="forte">agendar.</span></h2>
         <div class="acordeao">
-          <details><summary>Por que um sinal de R$ 10?<svg viewBox="0 0 16 16"><use href="#mais"/></svg></summary><div class="acordeao__corpo"><p>O sinal segura a sua cadeira e sai do valor do corte. Desmarcou até 12 horas antes, ele volta inteiro. Depois disso, ou se você faltar, ele cobre o tempo do barbeiro.</p></div></details>
+          <details><summary>Posso remarcar ou cancelar?<svg viewBox="0 0 16 16"><use href="#mais"/></svg></summary><div class="acordeao__corpo"><p>Pode, pelo próprio site, até 2 horas antes do horário. Você entra com o celular ou o e-mail, sem senha, e vê os seus horários marcados.</p></div></details>
           <details><summary>E se eu me atrasar?<svg viewBox="0 0 16 16"><use href="#mais"/></svg></summary><div class="acordeao__corpo"><p>A cadeira fica segurada por 10 minutos. Passou disso, a gente encaixa você no próximo horário livre do mesmo barbeiro.</p></div></details>
-          <details><summary>Quando marco o próximo corte?<svg viewBox="0 0 16 16"><use href="#mais"/></svg></summary><div class="acordeao__corpo"><p>Um degradê segura umas três semanas. Na confirmação a gente já sugere a data e segura o horário, se você quiser.</p></div></details>
+          <details><summary>Quando marco o próximo corte?<svg viewBox="0 0 16 16"><use href="#mais"/></svg></summary><div class="acordeao__corpo"><p>Um degradê segura umas três semanas. Na confirmação dá para salvar o horário no calendário do celular, e o próximo você marca em um minuto.</p></div></details>
           <details><summary>Vocês atendem sem hora marcada?<svg viewBox="0 0 16 16"><use href="#mais"/></svg></summary><div class="acordeao__corpo"><p>Sim, de segunda a sábado até as 18h, por ordem de chegada. Com hora marcada você não espera.</p></div></details>
-          <details><summary>Como eu pago?<svg viewBox="0 0 16 16"><use href="#mais"/></svg></summary><div class="acordeao__corpo"><p>Pix, crédito ou débito, na cadeira. O sinal é pago no agendamento e já vem descontado.</p></div></details>
+          <details><summary>Como eu pago?<svg viewBox="0 0 16 16"><use href="#mais"/></svg></summary><div class="acordeao__corpo"><p>Pix, crédito ou débito, na cadeira. Quem é do clube paga a assinatura no cartão, todo mês, e tem 10% nos serviços fora do plano.</p></div></details>
         </div>
       </div>
       <div class="secao__miolo">
@@ -465,24 +467,6 @@
     </div>
   </footer>
 
-  <!-- AGENDAMENTO: gaveta em quatro passos; o conteúdo é montado pelo src/agenda.js -->
-  <div class="agenda" hidden>
-    <div class="agenda__veu" data-fechar></div>
-    <aside class="agenda__gaveta" role="dialog" aria-modal="true" aria-labelledby="agenda-titulo">
-      <header class="agenda__topo">
-        <p class="agenda__passo mono" data-passo-rotulo>Passo 1 de 4</p>
-        <h2 class="agenda__titulo" id="agenda-titulo" data-passo-titulo>Escolha o serviço</h2>
-        <span class="agenda__barra" aria-hidden="true"><i></i></span>
-        <button class="agenda__fechar" type="button" data-fechar aria-label="Fechar o agendamento"><svg viewBox="0 0 16 16"><use href="#mais"/></svg></button>
-      </header>
-      <div class="agenda__corpo" data-corpo></div>
-      <footer class="agenda__rodape">
-        <p class="agenda__resumo mono" data-resumo>Nada escolhido ainda</p>
-        <button class="agenda__voltar" type="button" data-voltar>Voltar</button>
-        <button class="botao botao--claro botao--pequeno agenda__seguir" type="button" data-seguir disabled>Continuar</button>
-      </footer>
-    </aside>
-  </div>
 
   <script type="module" src="/src/main.js"></script>
 </body>

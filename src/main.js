@@ -13,7 +13,7 @@ import { heroRolando, luzNasLetras } from './motion/hero.js';
 import { barra } from './motion/nav.js';
 import { titulos } from './motion/titulos.js';
 import { secoes } from './secoes/index.js';
-import { agenda } from './agenda.js';
+import { agendar } from './agendar.js';
 
 // a primeira pintura nasce sem transição (nada pisca); depois de dois quadros as transições valem
 requestAnimationFrame(() => requestAnimationFrame(() => document.documentElement.classList.add('assentou')));
@@ -40,7 +40,7 @@ const nav = barra({ lenis });
 const hero = heroRolando({ cena, aoClarear: (claro) => nav.heroClaro(claro) });
 titulos();
 secoes({ lenis });
-agenda({ lenis });
+agendar();
 
 abertura({ lenis, cena, aoTerminar: () => { medeLuz(); hero.aplica(); } });
 

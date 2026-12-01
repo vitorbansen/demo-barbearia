@@ -21,7 +21,7 @@ Landing page da Pente Fino, uma barbearia fictícia ("Você escolhe o corte. A g
   | `src/secoes/index.js` | as seções: horário de verdade, cardápio, espelhos, cortes, clube, bancada, vale-presente, avaliações, endereço, dúvidas e rodapé |
   | `src/secoes/manifesto.js` | o carrossel de três peças 3D feitas em código, nos dois canvas (atrás e na frente da frase) |
   | `src/secoes/horario.js`, `odometro.js` | o horário da casa e a próxima cadeira livre (`?hora=14:20` simula a hora); o hodômetro dos números |
-  | `src/agenda.js` | a gaveta de agendamento: passos, horários, máscaras, confirmação e o `.ics` |
+  | `src/agendar.js` | todo "Agendar" abre o sistema de agendamento da RV Tech (`AGENDA_URL`); o site não tem mais gaveta própria |
 - **Parâmetros de URL**: `?tema=preto | vinho | conhaque` troca o couro da cadeira; `?hora=HH:MM` simula a hora (status do hero, fecho e grade de horários).
 
 ## Design system

@@ -17,7 +17,7 @@ import { CELULAR } from '../motion/ease.js';
 
 const FATOS = [
   { grande: '−1 dia', legenda: 'lembrete no WhatsApp na véspera' },
-  { grande: 'R$ 10', legenda: 'de sinal, que sai do valor do corte' },
+  { grande: '2 h', legenda: 'antes, ainda dá para remarcar pelo site' },
   { grande: '60 s', legenda: 'para agendar, de madrugada ou não' },
 ];
 const PASSO = (Math.PI * 2) / 3;
@@ -31,6 +31,7 @@ const limita = (v, m) => Math.max(-m, Math.min(m, v));
 
 export function manifesto() {
   const sec = document.querySelector('.manifesto');
+  if (!sec) return; // seção comentada no index.html
   const fixo = sec.querySelector('.manifesto__fixo');
   const cFundo = sec.querySelector('.manifesto__gl--fundo');
   const cFrente = sec.querySelector('.manifesto__gl--frente');
